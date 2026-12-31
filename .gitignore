@@ -1,0 +1,10 @@
+.repo/
+out/
+vendor/
+*.img
+*.zip
+*.tar
+*.tar.gz
+*.pem
+*.pk8
+*.key
