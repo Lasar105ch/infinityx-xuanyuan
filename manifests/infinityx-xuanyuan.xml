@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Starting local manifest for the Xuanyuan Infinity X port.
+  The device tree is not yet verified with the Infinity X 17 source tree.
+-->
+<manifest>
+    <remote name="xuanyuan-user" fetch="https://github.com/" />
+    <project name="Lasar105ch/infinityx-xuanyuan"
+             path="device/xiaomi/xuanyuan"
+             remote="xuanyuan-user"
+             revision="main" />
+
+    <remote name="xiaomi-8750" fetch="https://github.com/xiaomi-8750/" />
+    <project name="proprietary_vendor_xiaomi_xuanyuan"
+             path="vendor/xiaomi/xuanyuan"
+             remote="xiaomi-8750"
+             revision="beryl" />
+    <project name="android_device_xiaomi_xuanyuan-kernel"
+             path="device/xiaomi/xuanyuan-kernel"
+             remote="xiaomi-8750"
+             revision="beryl" />
+</manifest>

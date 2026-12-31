@@ -2,28 +2,26 @@
 
 Work in progress for a native Android 17 / Project Infinity X port to the Xiaomi 15 Ultra (`xuanyuan`, Qualcomm SM8750).
 
-## Current status
+This repository contains the device configuration baseline and port notes. The baseline comes from the Xiaomi SM8750 group's AOSPA Android 16 `beryl` tree. Initial Infinity X product and lunch definitions plus the requested model/maintainer/unofficial labels have been added, but the tree has **not been built or tested** against Infinity X 17.
 
-This repository is a **port-preparation scaffold**, not a buildable device tree or ROM. It records the donor projects, known gaps, and port plan. The available device configuration is based on the Xiaomi SM8750 group's AOSPA Android 16 `beryl` tree; that branch is a hardware reference and has not been adapted or verified against Infinity X 17.
+## Current state
 
-See [PORTING.md](PORTING.md) and the donor-only manifest at [manifests/xuanyuan-beryl-donor.xml](manifests/xuanyuan-beryl-donor.xml).
+- Product target: `infinity_xuanyuan`
+- Maintainer label: `Lazartech_`
+- Build channel label: unofficial
+- UDFPS build flag: enabled; fingerprint behavior is not yet verified
+- Default density: 560, already present in the donor tree
+- Device model property: Xiaomi 15 Ultra; regional certification codes remain unchanged
 
-## Planned device goals
+See [PORTING.md](PORTING.md) for known gaps and the next steps. The manifest at [manifests/infinityx-xuanyuan.xml](manifests/infinityx-xuanyuan.xml) is a starting dependency list, not a guarantee that the full tree syncs or builds.
 
-- Native Infinity X 17 build for `xuanyuan`, not a Treble GSI
-- Correct Xiaomi 15 Ultra model and market name
-- Stock display resolution and default density
-- Working under-display fingerprint unlock
-- Maintainer branding: `Lazartech_`
-- Unofficial build labeling
+## Build scope
 
-## Repository contents
+This is a device-tree repository, not the full Android source checkout. Keep complete source checkouts, build output, ROM images, extracted proprietary blobs and signing keys off this repository. The full Android build belongs on a Linux build host.
 
-Only source configuration, manifests and notes belong here. Do not commit full Android source checkouts, build output, ROM images, extracted proprietary blobs, signing keys or private device logs. The complete Android checkout and build output belong on a Linux build host.
-
-## Upstream references
+## References
 
 - [Infinity X manifest, branch 17](https://github.com/ProjectInfinity-X/manifest/tree/17)
-- [Xiaomi SM8750 Xuanyuan device tree, branch beryl](https://github.com/xiaomi-8750/android_device_xiaomi_xuanyuan/tree/beryl)
+- [Original Xuanyuan device tree, branch beryl](https://github.com/xiaomi-8750/android_device_xiaomi_xuanyuan/tree/beryl)
 - [Xuanyuan kernel prebuilt tree, branch beryl](https://github.com/xiaomi-8750/android_device_xiaomi_xuanyuan-kernel/tree/beryl)
 - [Xuanyuan vendor tree, branch beryl](https://github.com/xiaomi-8750/proprietary_vendor_xiaomi_xuanyuan/tree/beryl)

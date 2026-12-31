@@ -1,0 +1,5 @@
+# Charge
+hal_attribute(micharge)
+
+# SLA
+hal_attribute(slaaidlservice)

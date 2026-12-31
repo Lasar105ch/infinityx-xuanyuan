@@ -1,0 +1,15 @@
+<!--
+     # SPDX-FileCopyrightText: Paranoid Android
+     # SPDX-License-Identifier: Apache-2.0
+-->
+<manifest version="1.0" type="device" target-level="202404">
+    <hal format="aidl">
+        <name>android.hardware.contexthub</name>
+        <version>3</version>
+        <fqname>IContextHub/default</fqname>
+    </hal>
+    <hal format="aidl">
+        <name>vendor.qti.sla.service</name>
+        <fqname>ISlaAIDLService/default</fqname>
+    </hal>
+</manifest>

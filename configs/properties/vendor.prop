@@ -1,0 +1,56 @@
+# Audio
+persist.vendor.audio.misound.disable=true
+ro.audio.monitorRotation=true
+ro.audio.spatializer_enabled=true
+ro.vendor.audio.feature.spatial=5
+ro.vendor.audio.dolby.vision.support=true
+ro.vendor.audio.misound.bluetooth.enable=false
+ro.vendor.audio.multichannel.5point1.headset=true
+ro.vendor.audio.multi.channel=true
+ro.vendor.audio.multichannel.5point1=false
+ro.vendor.audio.support.sound.id=true
+ro.vendor.audio.videobox.switch=true
+vendor.audio.dolby.control.support=true
+vendor.audio.spkcal.copy.inhal=true
+
+# Camera
+ro.camera.enableCamera1MaxZsl=1
+ro.camerax.extensions.enabled=true
+
+# DRM
+drm.service.enabled=true
+
+# Fingerprint
+persist.vendor.fingerprint.type=udfps
+persist.vendor.fingerprint.sensor_location=720|2502|147
+persist.vendor.qfp=true
+persist.vendor.sys.fp.fod.delay.fingerdown.ms=20
+
+# Gatekeeper
+vendor.gatekeeper.disable_spu=true
+vendor.gatekeeper.is_security_level_spu=0
+
+# Graphics
+graphics.gpu.profiler.support=true
+ro.hardware.egl=adreno
+ro.hardware.vulkan=adreno
+ro.opengles.version=196610
+
+# Incremental FS
+ro.incremental.enable=yes
+
+# Keystore
+ro.hardware.keystore_desede=true
+
+# Media
+debug.stagefright.c2inputsurface=-1
+media.c2.hal.selection=aidl
+media.stagefright.enable-player=true
+media.stagefright.enable-http=true
+media.stagefright.enable-aac=true
+media.stagefright.enable-qcp=true
+media.stagefright.enable-fma2dp=true
+media.stagefright.enable-scan=true
+media.stagefright.thumbnail.prefer_hw_codecs=true
+ro.mediaserver.64b.enable=true
+vendor.media.omx=0

@@ -1,0 +1,33 @@
+# Audio
+ro.vendor.audio.camera.loopback.support=true
+
+# Bluetooth
+bluetooth.device.default_name=Xiaomi 15 Ultra
+
+# Display
+persist.sys.sf.color_mode=0
+persist.sys.sf.native_mode=258
+ro.vendor.display.type=oled
+ro.surface_flinger.use_content_detection_for_refresh_rate=true
+ro.surface_flinger.set_display_power_timer_ms=1000
+ro.surface_flinger.set_touch_timer_ms=200
+ro.surface_flinger.set_idle_timer_ms=80
+vendor.display.disable_cwb_call=0
+vendor.display.enable_cwb_notify_sensor=1
+
+# Displayfeature
+sys.displayfeature.entry.enable=true
+
+# Marketname
+ro.product.marketname=Xiaomi 15 Ultra
+
+# NFC
+ro.nfc.port=I2C
+
+# Sensor
+persist.vendor.sensor.mischeck=true
+ro.vendor.sensor.maxbrightness=5460
+ro.vendor.proxcal.factor=2.8
+
+# USB
+vendor.usb.product_string=Xiaomi 15 Ultra

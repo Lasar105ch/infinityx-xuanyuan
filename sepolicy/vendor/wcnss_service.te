@@ -1,0 +1,4 @@
+allow vendor_wcnss_service vendor_mac_vendor_data_file:dir rw_dir_perms;
+allow vendor_wcnss_service vendor_mac_vendor_data_file:file create_file_perms;
+allow vendor_wcnss_service vendor_modem_data_file:dir { add_name getattr open read remove_name search setattr write };
+allow vendor_wcnss_service vendor_modem_data_file:file { append create getattr open read rename setattr unlink write };

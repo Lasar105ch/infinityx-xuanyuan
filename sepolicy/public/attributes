@@ -1,0 +1,4 @@
+# Sensors
+attribute vendor_hal_tofsensorservice_xiaomi;
+attribute vendor_hal_tofsensorservice_xiaomi_client;
+attribute vendor_hal_tofsensorservice_xiaomi_server;

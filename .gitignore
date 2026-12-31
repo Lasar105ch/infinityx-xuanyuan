@@ -1,6 +1,6 @@
-.repo/
-out/
-vendor/
+/.repo/
+/out/
+/vendor/
 *.img
 *.zip
 *.tar
@@ -8,3 +8,4 @@ vendor/
 *.pem
 *.pk8
 *.key
+/signing-keys/
