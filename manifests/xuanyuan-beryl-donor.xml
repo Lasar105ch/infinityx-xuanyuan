@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Donor-only dependency reference for the Android 16 AOSPA beryl baseline.
+  Do not treat this as a validated Infinity X 17 build manifest.
+-->
+<manifest>
+    <remote name="xiaomi-8750" fetch="https://github.com/xiaomi-8750/" />
+
+    <project name="android_device_xiaomi_xuanyuan"
+             path="device/xiaomi/xuanyuan"
+             remote="xiaomi-8750"
+             revision="beryl" />
+
+    <project name="proprietary_vendor_xiaomi_xuanyuan"
+             path="vendor/xiaomi/xuanyuan"
+             remote="xiaomi-8750"
+             revision="beryl" />
+
+    <project name="android_device_xiaomi_xuanyuan-kernel"
+             path="device/xiaomi/xuanyuan-kernel"
+             remote="xiaomi-8750"
+             revision="beryl" />
+</manifest>
